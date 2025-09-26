@@ -1,0 +1,18 @@
+int main() {
+    int a, b, somme;
+
+    // Demande à l'utilisateur d'entrer deux nombres
+    printf("Entrez le premier nombre : ");
+    scanf("%d", &a);
+
+    printf("Entrez le deuxième nombre : ");
+    scanf("%d", &b);
+
+    // Calcule la somme
+    somme = a + b;
+
+    // Affiche le résultat
+    printf("La somme de %d et %d est %d\n", a, b, somme);
+
+   return 0;
+}
